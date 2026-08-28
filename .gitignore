@@ -1,0 +1,21 @@
+# Raw captures - too large and potentially sensitive for git
+captures/*.pcap
+captures/*.pcapng
+*.pcap
+*.pcapng
+
+# Logs (Zeek, Wazuh, etc.) - regenerated, not source
+logs/*.log
+logs/**/*.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment / secrets
+.env
+
+# OS junk
+.DS_Store
